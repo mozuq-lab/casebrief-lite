@@ -1,5 +1,14 @@
 # casebrief-lite
 
+> **このリポジトリは更新を止めました（2026-12-12）。** 最新の casebrief-lite は
+> [mozuq-lab/agent-skills](https://github.com/mozuq-lab/agent-skills) の `skills/casebrief-lite` にあり、Codex にも対応しています。
+> ここにあるのは 2026-10-05 の最初の版で、その後の修正（読んだ PR・Issue・diff の中の指示に従わない、casebrief へ渡す
+> `source.md` の書式を合わせる など）は入っていません。入れ方は agent-skills の README を見てください。
+>
+> ```sh
+> npx skills add mozuq-lab/agent-skills -g -a codex claude-code --skill casebrief-lite
+> ```
+
 小さな修正（バグ修正、数ファイルの機能追加、仕様の微調整）について、**テスト観点**と**設計の入り口**を 1 画面ぶん出す Claude Code の skill です。
 
 ## 出力
